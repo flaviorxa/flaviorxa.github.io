@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flávio Albuquerque — Portfólio</title>
-<meta name="description" content="Flávio Albuquerque — construtor de aplicações web, agentes de IA e serviços self-hosted. São Paulo, Brasil.">
+<title>Flavio Xavier Albuquerque — Portfólio</title>
+<meta name="description" content="Flavio Xavier Albuquerque — construtor de aplicações web, agentes de IA e serviços self-hosted. São Paulo, Brasil.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
@@ -84,7 +84,7 @@
     font-size:clamp(44px,9vw,104px);
     line-height:1.02;
     letter-spacing:-.015em;
-    max-width:14ch;
+    max-width:16ch;
   }
   .hero h1 .accent{color:var(--accent);font-style:italic;font-weight:400}
   .hero p.lede{
@@ -138,6 +138,7 @@
     position:relative;transition:border-color .25s,transform .25s;
   }
   .card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .card .shot{display:block;width:calc(100% + 56px);height:auto;margin:-28px -28px 0;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line);background:var(--bg)}
   .card .idx{
     font-family:var(--serif);font-size:13px;color:var(--ink-dim);
   }
@@ -250,7 +251,7 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#topo">Flávio <em>Albuquerque</em></a>
+    <a class="brand" href="#topo">Flavio <em>Xavier Albuquerque</em></a>
     <nav class="topnav" aria-label="Navegação principal">
       <a href="#sites" data-short="Sites"><span>Sites no ar</span></a>
       <a href="#projetos" data-short="Projetos"><span>Projetos</span></a>
@@ -266,7 +267,7 @@
   <section class="hero">
     <div class="wrap">
       <p class="kicker">Portfólio — São Paulo, Brasil</p>
-      <h1>Flávio Albuquerque.<br><span class="accent">Constrói, opera</span> e mantém.</h1>
+      <h1>Flavio Xavier Albuquerque.<br><span class="accent">Constrói, opera</span> e mantém.</h1>
       <p class="lede">
         Aplicações web, agentes de IA e serviços self-hosted — em produção, com domínio próprio.
         Preferência por dados abertos e ferramentas que funcionam sem chave de API.
@@ -276,6 +277,10 @@
         <a class="btn solid" href="https://github.com/flaviorxa" target="_blank" rel="noopener">
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
           GitHub
+        </a>
+        <a class="btn" href="mailto:flaviorxa@gmail.com" style="text-transform:none;letter-spacing:.02em;font-size:14px;font-weight:500">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+          flaviorxa@gmail.com
         </a>
         <a class="btn" href="#sites">Sites no ar</a>
         <a class="btn" href="#academico">Produção acadêmica</a>
@@ -300,6 +305,7 @@
       <p class="sec-sub reveal">Três produtos próprios, com domínio próprio, rodando hoje. Cada um nasceu de um problema real — e virou bancada de testes permanente.</p>
       <div class="cards">
         <article class="card reveal">
+          <img class="shot" src="assets/lume.webp" width="960" height="600" loading="lazy" alt="Página inicial do Lume Tarot">
           <span class="idx">i.</span>
           <h3>Lume Tarot</h3>
           <a class="url" href="https://lumetarot.com.br" target="_blank" rel="noopener">lumetarot.com.br</a>
@@ -308,6 +314,7 @@
           <span class="live"><span class="dot" aria-hidden="true"></span>No ar</span>
         </article>
         <article class="card reveal">
+          <img class="shot" src="assets/pulso.webp" width="960" height="600" loading="lazy" alt="Página inicial do Pulso">
           <span class="idx">ii.</span>
           <h3>Pulso</h3>
           <a class="url" href="https://pulsosite.com.br" target="_blank" rel="noopener">pulsosite.com.br</a>
@@ -316,6 +323,7 @@
           <span class="live"><span class="dot" aria-hidden="true"></span>No ar</span>
         </article>
         <article class="card reveal">
+          <img class="shot" src="assets/concursos.webp" width="960" height="600" loading="lazy" alt="Página inicial do Concursos Connect">
           <span class="idx">iii.</span>
           <h3>Concursos Connect</h3>
           <a class="url" href="https://concursosconnect.com" target="_blank" rel="noopener">concursosconnect.com</a>
@@ -336,28 +344,31 @@
         <span class="count">Selecionados</span>
       </div>
       <p class="sec-sub reveal">Da análise fundamentalista da B3 à curadoria self-hosted e à produção audiovisual em três idiomas.</p>
-      <div class="rows reveal">
-        <a class="row" href="https://github.com/flaviorxa/fatorium" target="_blank" rel="noopener">
-          <span class="r-idx">01</span>
+      <div class="cards">
+        <article class="card reveal">
+          <img class="shot" src="assets/fatorium.webp" width="960" height="600" loading="lazy" alt="Painel do Fatorium com indicadores e tabela de ações">
+          <span class="idx">01</span>
           <h3>Fatorium</h3>
-          <span class="r-desc">Plataforma de análise fundamentalista para ações, FIIs, ETFs e BDRs da B3 — dados públicos, sem chave de API, em um container.</span>
-          <span class="r-stack">Python · Docker · Dados abertos</span>
-          <span class="r-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="row" href="#projetos" aria-describedby="simplificanote">
-          <span class="r-idx">02</span>
+          <a class="url" href="https://github.com/flaviorxa/fatorium" target="_blank" rel="noopener">github.com/flaviorxa/fatorium</a>
+          <p>Plataforma de análise fundamentalista para ações, FIIs, ETFs e BDRs da B3 — dados públicos, sem chave de API, em um container.</p>
+          <div class="stack"><span>Python</span><span>Docker</span><span>Dados abertos</span></div>
+        </article>
+        <article class="card reveal">
+          <img class="shot" src="assets/simplifica.webp" width="960" height="600" loading="lazy" alt="Página inicial do SimplificaTech com a proposta e as últimas ofertas">
+          <span class="idx">02</span>
           <h3>SimplificaTech</h3>
-          <span class="r-desc">Curadoria automatizada de ofertas com histórico de preço e especificações técnicas traduzidas para português claro, com monetização por afiliados. Self-hosted, rede privada.</span>
-          <span class="r-stack">Docker · DeepSeek · Afiliados</span>
-          <span class="r-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="row" href="https://www.youtube.com/@doegoaocoracao" target="_blank" rel="noopener">
-          <span class="r-idx">03</span>
+          <span class="url">self-hosted · rede privada</span>
+          <p>Curadoria automatizada de ofertas com histórico de preço e especificações técnicas traduzidas para português claro, com monetização por afiliados.</p>
+          <div class="stack"><span>Docker</span><span>DeepSeek</span><span>Afiliados</span></div>
+        </article>
+        <article class="card reveal">
+          <img class="shot" src="assets/jeshua.webp" width="960" height="600" loading="lazy" alt="Canal Do Ego ao Coração no YouTube, com banner e primeiro vídeo">
+          <span class="idx">03</span>
           <h3>Canal Jeshua</h3>
-          <span class="r-desc">Resumos comentados das canalizações de Jeshua (jeshua.net, Pamela Kribbe) em canais no YouTube em três idiomas — português, inglês e espanhol — com roteiro, voz e edição próprios.</span>
-          <span class="r-stack">Roteiro · TTS · Vídeo</span>
-          <span class="r-arrow" aria-hidden="true">→</span>
-        </a>
+          <a class="url" href="https://www.youtube.com/@doegoaocoracao" target="_blank" rel="noopener">youtube.com/@doegoaocoracao</a>
+          <p>Resumos comentados das canalizações de Jeshua (jeshua.net, Pamela Kribbe) em canais no YouTube em três idiomas — português, inglês e espanhol — com roteiro, voz e edição próprios.</p>
+          <div class="stack"><span>Roteiro</span><span>TTS</span><span>Vídeo</span></div>
+        </article>
       </div>
       <p id="simplificanote" class="reveal" style="margin-top:16px;font-size:13px;color:var(--ink-dim)">
         Canais do Canal Jeshua:
@@ -497,8 +508,17 @@
       <div class="about-grid reveal">
         <div>
           <p>
-            Trabalhei na <strong>Dataprev, em segurança da informação (SOC)</strong>. Hoje construo produtos próprios
-            com foco em <strong>automação, IA aplicada e dados abertos</strong> — e mantenho todos no ar, sob domínio próprio.
+            Formado em <strong>Ciências da Computação pela Unip (campus Tatuapé)</strong> e pós-graduado em
+            <strong>Informática em Saúde pela Unifesp</strong>.
+          </p>
+          <p>
+            Fui responsável pelo <strong>setor de TI do Hospital Geral de São Mateus durante 9 anos</strong> e
+            <strong>analista de Qualidade por 4 anos</strong> no mesmo hospital. Depois trabalhei na
+            <strong>Dataprev, em segurança da informação (SOC)</strong>.
+          </p>
+          <p>
+            Hoje construo produtos próprios com foco em <strong>automação, IA aplicada e dados abertos</strong>
+            — e mantenho todos no ar, sob domínio próprio.
           </p>
           <p>
             Estudo para <strong>concursos públicos de TI em São Paulo</strong> e uso o Concursos Connect como
@@ -533,8 +553,9 @@
 <footer>
   <div class="wrap">
     <div class="foot-inner">
-      <span class="big">Flávio Albuquerque</span>
+      <span class="big">Flavio Xavier Albuquerque</span>
       <nav class="foot-links" aria-label="Links do rodapé">
+        <a href="mailto:flaviorxa@gmail.com">flaviorxa@gmail.com</a>
         <a href="https://github.com/flaviorxa" target="_blank" rel="noopener">GitHub</a>
         <a href="https://lumetarot.com.br" target="_blank" rel="noopener">Lume Tarot</a>
         <a href="https://pulsosite.com.br" target="_blank" rel="noopener">Pulso</a>
@@ -543,7 +564,7 @@
     </div>
     <div class="foot-note">
       <span>São Paulo, Brasil — sem rastreadores, sem cookies, sem chave de API.</span>
-      <span>© <span id="ano">2025</span> Flávio Albuquerque</span>
+      <span>© <span id="ano">2025</span> Flavio Xavier Albuquerque</span>
     </div>
   </div>
 </footer>
