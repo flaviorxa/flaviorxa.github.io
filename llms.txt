@@ -1,0 +1,24 @@
+# Flavio Xavier Albuquerque — Portfólio
+
+> Portfólio de Flavio Xavier Albuquerque (São Paulo, Brasil): sites em produção, projetos de software e produção acadêmica.
+> Construo e opero aplicações web, agentes de IA e serviços self-hosted, com preferência por dados abertos e ferramentas sem chave de API.
+
+## Página
+- [Portfólio](https://flaviorxa.github.io/): nome completo, sites, projetos, formação, trajetória e produção acadêmica.
+
+## Sites no ar
+- [Lume Tarot](https://lumetarot.com.br/): tarot para autoconhecimento, leituras conduzidas por IA em português, espanhol e inglês.
+- [Pulso](https://pulsosite.com.br/): laudo técnico de site automatizado — Lighthouse em perfil de celular e verificações diretas, sem LLM.
+- [Concursos Connect](https://concursosconnect.com/): planejamento para concursos públicos — catálogo verificado, plano de estudos pelo edital e radar de prazos.
+
+## Outros projetos
+- [Fatorium](https://github.com/flaviorxa/fatorium): análise fundamentalista de ações, FIIs, ETFs e BDRs da B3, dados públicos, sem chave de API.
+- SimplificaTech: curadoria self-hosted de ofertas com histórico de preço e especificações em português claro.
+- [Canal Jeshua](https://www.youtube.com/@doegoaocoracao): resumos comentados das canalizações de Jeshua (jeshua.net) em português, inglês e espanhol.
+
+## Produção acadêmica
+- 14 resumos publicados em anais do Congresso Brasileiro de Medicina Intensiva (CBMI), 2022–2024, grupo do Dr. Firmino Haag (UTI adulto de hospital público da região metropolitana de São Paulo). Links oficiais na seção "Produção acadêmica" da página.
+
+## Contato
+- flaviorxa@gmail.com
+- GitHub: https://github.com/flaviorxa
