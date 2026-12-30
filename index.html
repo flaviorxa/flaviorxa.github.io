@@ -216,6 +216,9 @@
   .card .url{font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
   .card .url:hover{text-decoration:underline}
   .card p{font-size:14.5px;color:var(--ink-dim);flex:1}
+  .social{display:flex;flex-wrap:wrap;gap:4px 14px}
+  .social a{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s,border-color .2s}
+  .social a:hover{color:var(--accent);border-color:var(--accent)}
   .stack{display:flex;flex-wrap:wrap;gap:6px}
   .stack span{
     font-size:11px;letter-spacing:.06em;text-transform:uppercase;
@@ -379,8 +382,14 @@
           <span class="idx">i.</span>
           <h3>Lume Tarot</h3>
           <a class="url" href="https://lumetarot.com.br" target="_blank" rel="noopener">lumetarot.com.br</a>
-          <p>Tarot para autoconhecimento: leituras conduzidas por IA que interpretam e concluem, em português, espanhol e inglês — com histórico, Carta do Dia e app Android (TWA).</p>
-          <div class="stack"><span>Fastify</span><span>React</span><span>SQLite</span><span>LLM</span><span>PWA</span></div>
+          <p>Tarot para consciência: leituras escritas por IA que interpretam e concluem, em português, espanhol e inglês — grátis uma por dia, com Acompanhamento mensal, Carta do Dia por e-mail e app Android (TWA).</p>
+          <div class="social">
+            <a href="https://www.instagram.com/_lumetarot/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/@_lumetarot" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.youtube.com/@lumetarot" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.facebook.com/lumetarot" target="_blank" rel="noopener">Facebook</a>
+          </div>
+          <div class="stack"><span>Fastify</span><span>React</span><span>SQLite</span><span>LLM</span><span>PWA</span><span>Android</span></div>
           <span class="live"><span class="dot" aria-hidden="true"></span>No ar</span>
         </article>
         <article class="card reveal">
@@ -388,7 +397,7 @@
           <span class="idx">ii.</span>
           <h3>Pulso</h3>
           <a class="url" href="https://pulsosite.com.br" target="_blank" rel="noopener">pulsosite.com.br</a>
-          <p>Laudo técnico de site automatizado: Lighthouse em perfil de celular somado a verificações diretas, com nota, achados e prioridades. Sem LLM e sem chave de API.</p>
+          <p>Laudo técnico de site em cinco notas, com medição grátis em 2–3 minutos, laudo completo, monitoramento mensal, criação de sites e atendimento com IA.</p>
           <div class="stack"><span>Lighthouse</span><span>SEO</span><span>Self-hosted</span><span>Node.js</span></div>
           <span class="live"><span class="dot" aria-hidden="true"></span>No ar</span>
         </article>
@@ -397,7 +406,11 @@
           <span class="idx">iii.</span>
           <h3>Concursos Connect</h3>
           <a class="url" href="https://concursosconnect.com" target="_blank" rel="noopener">concursosconnect.com</a>
-          <p>Planejamento para concursos públicos: catálogo verificado de oportunidades, escolha de alvo, plano de estudos pelo edital e radar de prazos.</p>
+          <p>Radar pessoal de concursos: catálogo verificado com fonte oficial, escolha de alvo, plano de estudos pelo edital, radar de prazos e lembretes por e-mail — sem senha e sem cartão.</p>
+          <div class="social">
+            <a href="https://www.instagram.com/concursosconnect/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/people/Concursos-Connect/61598342032238/" target="_blank" rel="noopener">Facebook</a>
+          </div>
           <div class="stack"><span>Next.js</span><span>SQLite</span><span>Automação</span><span>Docker</span></div>
           <span class="live"><span class="dot" aria-hidden="true"></span>No ar</span>
         </article>
@@ -435,17 +448,16 @@
           <img class="shot" src="assets/jeshua.webp" width="960" height="600" loading="lazy" alt="Canal Do Ego ao Coração no YouTube, com banner e primeiro vídeo">
           <span class="idx">03</span>
           <h3>Canal Jeshua</h3>
-          <a class="url" href="https://www.youtube.com/@doegoaocoracao" target="_blank" rel="noopener">youtube.com/@doegoaocoracao</a>
+          <span class="url">3 canais no YouTube</span>
           <p>Resumos comentados das canalizações de Jeshua (jeshua.net, Pamela Kribbe) em canais no YouTube em três idiomas — português, inglês e espanhol — com roteiro, voz e edição próprios.</p>
+          <div class="social">
+            <a href="https://www.youtube.com/@doegoaocoracao" target="_blank" rel="noopener">YouTube PT</a>
+            <a href="https://www.youtube.com/@fromegotoheart" target="_blank" rel="noopener">YouTube EN</a>
+            <a href="https://www.youtube.com/@egoalcorazon" target="_blank" rel="noopener">YouTube ES</a>
+          </div>
           <div class="stack"><span>Roteiro</span><span>TTS</span><span>Vídeo</span></div>
         </article>
       </div>
-      <p id="simplificanote" class="reveal" style="margin-top:16px;font-size:13px;color:var(--ink-dim)">
-        Canais do Canal Jeshua:
-        <a href="https://www.youtube.com/@doegoaocoracao" target="_blank" rel="noopener" style="color:var(--accent)">português</a> ·
-        <a href="https://www.youtube.com/@fromegotoheart" target="_blank" rel="noopener" style="color:var(--accent)">inglês</a> ·
-        <a href="https://www.youtube.com/@egoalcorazon" target="_blank" rel="noopener" style="color:var(--accent)">espanhol</a>
-      </p>
     </div>
   </section>
 
