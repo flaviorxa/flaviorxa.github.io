@@ -2,6 +2,7 @@
 
 > Portfólio de Flavio Xavier Albuquerque (São Paulo, Brasil): sites em produção, projetos de software e produção acadêmica.
 > Construo e opero aplicações web, agentes de IA e serviços self-hosted, com preferência por dados abertos e ferramentas sem chave de API.
+> Desenvolvimento com agentes de IA: Hermes Agent (orquestração e automação), OpenCode e Antigravity (implementação de código).
 
 ## Página
 - [Portfólio](https://flaviorxa.github.io/): nome completo, sites, projetos, formação, trajetória e produção acadêmica.
